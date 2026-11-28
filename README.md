@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/ZRAVEN_Logo_Black.png"
+  <img src="assets/ZRAVEN_Logo_White.png"
        width="520"
        alt="ZRAVEN — Think. Design. Build.">
 </p>
