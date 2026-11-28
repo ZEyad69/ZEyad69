@@ -4,64 +4,67 @@
 
 ### Computer and Communications Engineering Student | AI & Machine Learning
 
-I'm an engineering student from Egypt interested in Artificial Intelligence, Machine Learning, and Software Development.
+I'm an engineering student from Egypt interested in Artificial Intelligence, Machine Learning, Software Engineering, and building practical technology solutions.
 
-I enjoy building practical projects, solving problems, and continuously improving my technical skills.
+Through **ZRAVEN**, I document my learning journey, develop engineering projects, and explore ideas that can grow into real products.
 
 ---
 
-## 🛠️ Skills & Technologies
+## 🧠 Areas of Interest
+
+- Artificial Intelligence & Machine Learning
+- Python Development
+- Software Engineering & System Design
+- Data Analysis & SQL
+- Engineering and Product Development
+
+## 🛠️ Technologies & Skills
 
 - **Programming:** Python, C, C++
-- **AI & Machine Learning:** AI fundamentals, Machine Learning concepts
+- **AI & Machine Learning:** Supervised Learning, Regression, Classification, AI Fundamentals
 - **Databases:** SQL
 - **Web Development:** HTML
 - **Hardware & Embedded Systems:** Arduino
+- **Tools:** Git, GitHub, Jupyter Notebook
 
----
-## 📜 Certifications & Learning Journey
+## 📜 Certifications & Learning
 
-- **[CS50's Introduction to Artificial Intelligence with Python](https://certificates.cs50.io/10b92cb2-d522-4844-a661-022292298d84)** — Harvard University, 2026
-- **[Supervised Machine Learning: Regression and Classification](https://coursera.org/verify/QSO1KJFYSWEM)** — DeepLearning.AI & Stanford Online, Coursera, 2026
-- Completed Python for AI learning
-- Completed SQL learning
-- Arduino course — Excellent grade
+- **[Supervised Machine Learning: Regression and Classification](https://coursera.org/verify/QSO1KJFYSWEM)** — DeepLearning.AI & Stanford Online, Coursera (2026)
+- **[CS50's Introduction to Artificial Intelligence with Python](https://certificates.cs50.io/10b92cb2-d522-4844-a661-022292298d84)** — Harvard University (2026)
+- Python for AI — Completed
+- SQL Learning — Completed
+- Arduino Course — Excellent Grade
 
----
-
-## 🚀 Projects & Products by ZRAVEN
+## 🚀 Projects by ZRAVEN
 
 ### ARQO — Intelligent Software Product
 **Status:** In Development
 
-A modular software product under development as part of the ZRAVEN brand.
+A modular software product being developed under ZRAVEN, focused on turning an idea into a structured and practical software solution.
 
-### SignalSleuth — Time-Series Anomaly Detection
+### [SignalSleuth](https://github.com/ZEyad69/SignalSleuth)
+**Time-Series Anomaly Detection & Evaluation**
 
-A Python-based project focused on detecting anomalies in time-series data and evaluating detection systems through rigorous experiments.
+A Python project focused on detecting anomalies in time-series data and evaluating detection systems through transparent and reproducible experiments.
 
-- Multiple anomaly detection algorithms and baseline comparisons.
+- Anomaly detection algorithms and baseline comparisons.
 - Point-wise and event-level evaluation.
 - Precision, Recall, and F1-score.
 - Evaluation with and without Point Adjustment.
 - Automated testing and GitHub Actions CI.
 
-**[View Repository](https://github.com/ZEyad69/SignalSleuth)**
+### [Machine Learning From Scratch](https://github.com/ZEyad69/Machine-Learning-From-Scratch)
+**Supervised Machine Learning Implementations**
 
-### Machine Learning From Scratch
-
-A learning and implementation project exploring Machine Learning foundations using Python and NumPy.
+A structured learning repository exploring the mathematical foundations and Python implementations of supervised machine learning algorithms.
 
 - Linear Regression and Gradient Descent.
 - Logistic Regression and Classification.
-- Cost functions and optimization.
-- Feature scaling and model evaluation.
-- Practical Jupyter Notebook experiments.
-
-**[View Repository](https://github.com/ZEyad69/Machine-Learning-From-Scratch)**
+- Cost Functions and Optimization.
+- Feature Scaling and Polynomial Regression.
+- Regularization and Model Evaluation.
 
 ### CS50 AI Projects
-
 Completed all 12 projects as part of Harvard's CS50 AI course.
 
 Source code is kept private in accordance with course policy.
@@ -70,21 +73,22 @@ Source code is kept private in accordance with course policy.
 
 ## 🏷️ About ZRAVEN
 
-**ZRAVEN** is my personal engineering brand, representing my interest in innovation, engineering, and building intelligent products.
+**ZRAVEN** is my personal engineering brand — the identity under which I explore ideas, build projects, and develop products.
 
-Its philosophy:
+**Identity:** The Inventor  
+**Philosophy:** THINK. DESIGN. BUILD.
 
-- **Think** — Explore problems and develop ideas.
-- **Design** — Plan systems and engineer solutions.
-- **Build** — Turn concepts into practical products.
+Projects and products developed under this identity are part of a continuous journey of engineering, experimentation, and learning.
 
 ---
 
-## 📫 Connect With Me
+## 📫 Connect
 
 - **GitHub:** [@ZEyad69](https://github.com/ZEyad69)
 - **Email:** [zbakr2168@gmail.com](mailto:zbakr2168@gmail.com)
 
 ---
 
-*THINK. DESIGN. BUILD.*
+*Zeyad Bakr — Founder of ZRAVEN*
+
+**THINK. DESIGN. BUILD.**
