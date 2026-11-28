@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="assets/ZRAVEN_Logo_Black.png"
+       width="520"
+       alt="ZRAVEN — Think. Design. Build.">
+</p>
 # Hi, I'm Zeyad Bakr 👋
 
 > Building **ZRAVEN** — my personal engineering brand focused on turning ideas into intelligent products.
