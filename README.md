@@ -1,8 +1,15 @@
-<p align="center">
-  <img src="assets/ZRAVEN_Logo_White.png"
-       width="520"
-       alt="ZRAVEN — Think. Design. Build.">
-</p>
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/ZEyad69/ZEyad69/main/assets/ZRAVEN_Logo_White.png">
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/ZEyad69/ZEyad69/main/assets/ZRAVEN_Logo_Black.png">
+  <img
+    src="https://raw.githubusercontent.com/ZEyad69/ZEyad69/main/assets/ZRAVEN_Logo_Black.png"
+    width="520"
+    alt="ZRAVEN — THINK. DESIGN. BUILD.">
+</picture>
 # Hi, I'm Zeyad Bakr 👋
 
 > Building **ZRAVEN** — my personal engineering brand focused on turning ideas into intelligent products.
