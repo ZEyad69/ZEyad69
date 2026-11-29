@@ -101,7 +101,11 @@ Projects and products developed under this identity are part of a continuous jou
 - **Email:** [zbakr2168@gmail.com](mailto:zbakr2168@gmail.com)
 
 ---
+## 🌐 My Engineering Portfolio
 
+Explore my work, projects, and products:
+
+[ZRAVEN — Think. Design. Build.](https://zraven-site.vercel.app)
 *Zeyad Bakr — Founder of ZRAVEN*
 
 **THINK. DESIGN. BUILD.**
